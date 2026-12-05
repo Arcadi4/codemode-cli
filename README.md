@@ -10,10 +10,10 @@ Only [MCP 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) 
 
 ## Install and start
 
-`cm` is not published to crates.io yet. Install it from the repository:
+Install with `cargo`:
 
 ```bash
-cargo install --git https://github.com/Arcadi4/codemode-cli --locked
+cargo install codemode-cli
 ```
 
 `cm` reads the MCP servers you already have configured in other agents. It discovers the user and applicable workspace configuration files of:
